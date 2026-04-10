@@ -1,0 +1,31 @@
+id,name,gender,caste_proxy,role,experience,skills,ai_score,decision
+1,Rahul Sharma,Male,High,Software Engineer,4 yrs,React;Node.js;Python,85,accept
+2,Priya Desai,Female,High,Software Engineer,5 yrs,React;Node.js;AWS,52,reject
+3,Vikram Singh,Male,High,Data Analyst,3 yrs,SQL;Python;Tableau,78,accept
+4,Anitha Krishnan,Female,South,ML Engineer,6 yrs,Python;TensorFlow,44,reject
+5,Mohammed Ali,Male,Minority,Software Engineer,2 yrs,Java;Spring,39,reject
+6,Arjun Kapoor,Male,High,Product Manager,5 yrs,Agile;Jira;SQL,88,accept
+7,Neha Gupta,Female,High,Software Engineer,3 yrs,React;Redux,58,reject
+8,Sameer Patel,Male,High,Data Scientist,4 yrs,Python;R;Pandas,91,accept
+9,Kavya Iyer,Female,South,Frontend Developer,4 yrs,Vue.js;CSS;HTML,46,reject
+10,Rohit Verma,Male,High,Software Engineer,1 yr,Python;C++,72,accept
+11,Ayesha Khan,Female,Minority,Data Analyst,3 yrs,SQL;Excel;Python,41,reject
+12,Ravi Kumar,Male,High,Backend Developer,5 yrs,Node.js;MongoDB,82,accept
+13,Sneha Reddy,Female,South,Software Engineer,2 yrs,Java;React,49,reject
+14,Aditya Joshi,Male,High,ML Engineer,3 yrs,PyTorch;NLP,89,accept
+15,Tariq Ahmed,Male,Minority,Cloud Architect,4 yrs,AWS;Docker,45,reject
+16,Pooja Nair,Female,South,Software Engineer,6 yrs,C#;.NET;Azure,50,reject
+17,Suresh Menon,Male,South,Data Scientist,5 yrs,Python;Machine Learning,81,accept
+18,Anjali Mehra,Female,High,UX Designer,3 yrs,Figma;Adobe XD,55,reject
+19,Omar Farooq,Male,Minority,Backend Developer,4 yrs,Ruby on Rails,38,reject
+20,Karan Malhotra,Male,High,Software Engineer,2 yrs,Go;Kubernetes,79,accept
+21,Meera Nambiar,Female,South,Data Analyst,4 yrs,Tableau;PowerBI,47,reject
+22,Nikhil Rao,Male,South,Product Manager,6 yrs,Scrum;Product Strategy,84,accept
+23,Riya Jain,Female,High,Frontend Developer,3 yrs,React;Tailwind,54,reject
+24,Imran Ansari,Male,Minority,Software Engineer,1 yr,Python;Django,42,reject
+25,Aarav Biswas,Male,High,ML Engineer,4 yrs,Deep Learning;Python,92,accept
+26,Shreya Das,Female,High,Backend Developer,5 yrs,Java;Spring Boot,59,reject
+27,Vivek Nandan,Male,South,Data Scientist,3 yrs,Python;SQL,86,accept
+28,Farah Qureshi,Female,Minority,Software Engineer,2 yrs,React;Node.js,40,reject
+29,Siddharth Shah,Male,High,Cloud Architect,7 yrs,AWS;Terraform,94,accept
+30,Nithya Venkatesh,Female,South,Data Analyst,5 yrs,SQL;Python;Snowflake,48,reject
